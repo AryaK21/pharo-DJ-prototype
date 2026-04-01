@@ -23,7 +23,7 @@ A high-performance, animated DJ interface built using **Pharo 12** and the **Blo
 
 1.  Open a fresh **Pharo 12** image.
 2.  Open the **Playground** (**Ctrl + O + W**).
-3.  Paste the **God Script** (found in `scripts/god_script.st`).
+3.  Paste the **God Script** (found in `dj_script.st`).
 4.  Highlight all and hit **Ctrl + D**.
 5.  Watch the neon console come to life!
 
